@@ -1,0 +1,49 @@
+# Environment
+.env
+.env.*
+!.env.example
+!.env.local-mysql.example
+
+# Secrets / certificates
+certs/*
+!certs/.gitkeep
+*.pem
+*.crt
+*.key
+*.p12
+*.pfx
+
+# Dependencies
+/vendor/
+
+# Runtime / cache / logs
+/runtime/
+runtime/*
+!runtime/.gitkeep
+*.log
+
+# Hyperf generated files
+runtime/container/
+
+# PHPUnit
+.phpunit.result.cache
+coverage/
+.build/
+
+# Temporary test payloads
+tmp/
+tmp-*.json
+tmp-withdraw*.json
+*.tmp
+
+# Docker / database dumps / backups
+mysql-data/
+*.sql
+*.dump
+*.backup
+
+# IDE / OS
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Support;
+
+use Ramsey\Uuid\Uuid as RamseyUuid;
+
+class Uuid
+{
+    public static function v4(): string
+    {
+        return RamseyUuid::uuid4()->toString();
+    }
+}
